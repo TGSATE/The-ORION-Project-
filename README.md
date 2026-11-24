@@ -8,6 +8,7 @@ ORION is a layered global environment for learning, creativity, community, gover
 - **Call to Builders** — in the overview, under "Call to Builders: The Ground Floor of the ORION Ecosystem." This is a founder-credit build; there is no salary today.
 - **First milestone** — bring the front door online: the landing page, sign-up and login, a Singularity room once you're logged in, then the Playground. No code exists yet; nothing to inherit.
 - **Live working piece** — [Ghostwriter in the Mirror](https://ghostwriter-mirror.abethjones.workers.dev/): the writing mirror, a small working proof of the mirror idea. Separate from the Engine.
+- **Live documents** — the always-current versions of the Blueprint, the Build, the plain text, the image deck and more: [LIVE_DOCUMENTS.md](LIVE_DOCUMENTS.md)
 
 ## The archive
 
