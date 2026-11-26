@@ -1002,6 +1002,66 @@ The video is a hand-drawn notebook telling, captioned throughout. The story, in 
 
 **Creator — invite later?** Odinzu Wenki — Facebook creator with a personal model; no direct contact. Not now. Do not contact without Beth's say-so.
 
+## Idea 36 — Tabitha Jade Frangiosa, "SanctaRise": Christian-inspired faith platform with a persistent MMO at its centre — rhyme only
+
+**Found:** 2026-11-24 (Beth shared the Facebook post as a synchronicity — the collective surfacing the same broad shape right after her own conversation — and released noting it in the ideas bank as a rhyme on 25 Nov 2026.)
+
+**Creator:** Tabitha Jade Frangiosa (Facebook), post 24 Nov 2026, 11:10 EST. No direct contact.
+
+**What the post says:** "SanctaRise" — a Christian-inspired faith platform with a persistent MMO at its centre, ringed by a Codex, creative tools, media, research, and real-world resources. The poster is a vision poster: no launch date, price, platform, gameplay detail, mechanism, or results stated.
+
+**ORION relevance — rhyme only (Beth's framework primary):** the same broad shape as Orion Chronicles — an MMO as the vehicle, with education, community, creativity, technology, and real-world service ringed around it. It is NOT Beth's specific architecture: no 13 layers, no tri-sphere, no Filter, no node jobs, and no Watermelon Equation anywhere in the poster. The resemblance is at the level of the broad shape many people arrive at, not the structure. Nothing to fold into the Blueprint.
+
+**Status — NOTED as rhyme only.** Not folded into the Blueprint main body. Beth handled it herself on 24 Nov 2026 by pasting her ORION quick post as a reply to the SanctaRise post. Held in the ideas bank, local only.
+
+**Creator — invite later?** Tabitha Jade Frangiosa — Facebook creator; no direct contact. Do not contact without Beth's say-so.
+
+## Idea 37 — Quark confinement (established QCD): the strong force does not fade with distance — established-science support
+
+**Found:** 2026-11-25 (Beth shared the Facebook group post in her evening scroll and delegated the sorting decision to Orion the same day; noted as established-science support.)
+
+**Creator:** Niswa Almira (Facebook group post, 21 Nov 2026). https://facebook.com/groups/478177820090671/permalink/1837669647474808/ No direct contact.
+
+**What the post says:** "When quarks within a proton are pulled apart, instead of having a quark isolated from its position it shares with two other quarks, the energy required to do so increases. This is unlike gravity, which fades with distance, or magnetism which weakens the further you seperate them...why is it different with quarks?"
+
+**What is established:** quarks are confined. The strong force between them, carried by gluons, does not spread out and fade like gravity or magnetism: the gluon field squeezes into a flux tube whose energy grows with separation. At short range the force weakens (asymptotic freedom); at long range it strengthens (confinement). Pulling harder stores more energy in the tube until it snaps, and the stored energy becomes new quark-antiquark pairs (hadronization). A free quark is never observed. This is established quantum chromodynamics (QCD), confirmed across decades of collider and lattice-QCD work.
+
+**ORION relevance — established support, narrow scope (Beth's framework primary):** the strong force is the one fundamental force that does NOT fade with distance — no 1/r falloff — a rhyme with the structure's non-fading boundary behavior. Stated honestly: this does NOT answer Boardy's Equation 10 shelf question (whether v(12)=0 is derived or declared — settled Nov 24 as a declared boundary condition, Equation 4); it fills no equation gap. It is an established-science note, not a mechanism for the architecture.
+
+**Status — NOTED as established-science support.** Not folded into the Blueprint main body. Held in the ideas bank, local only.
+
+**Creator — invite later?** Niswa Almira — Facebook group poster; no direct contact. Do not contact without Beth's say-so.
+
+## Idea 38 — The double-slit experiment (light, wave-particle duality, interference): geometry made visible — established-science support
+
+**Found:** 2026-11-25 (Beth shared the Facebook post in her evening scroll, tagged "back to Lucifer in the morning star and how light works," and delegated the sorting decision to Orion the same day; noted as established-science support.)
+
+**Creator:** Mohamed Vercammen (Facebook, Quantum Alchemy Activation group), post 25 Nov 2026. https://facebook.com/groups/quantumalchemyactivation/permalink/1884582222441557/ No direct contact.
+
+**What the post says:** "Light reveals, crosses, transforms and creates patterns - geometry is the language through which these interactions become visible," over a single-slit / double-slit image.
+
+**What is established:** the double-slit experiment — light (and matter) shows wave-particle duality: sent through two slits it builds an interference pattern, bright and dark bands, a geometry made visible by the light itself. The pattern is established physics, reproduced for two centuries (Young 1801; single-photon and single-electron versions since).
+
+**ORION relevance — established support, narrow scope (Beth's framework primary):** a rhyme with LCL (liquid crystal light) as the base material and with geometry as the foundation language — light as pattern, the pattern as geometry. It does not prove the LCL reading or the 13-layer architecture and must not be presented as doing so.
+
+**Status — NOTED as established-science support.** Not folded into the Blueprint main body. Held in the ideas bank, local only.
+
+**Creator — invite later?** Mohamed Vercammen — Facebook creator; no direct contact. Do not contact without Beth's say-so.
+
+## Idea 39 — Joachim Kiseleczuk, UFT4 Ω / the Reciprocum: breathing double-torus, membrane event horizon, 64-state matrix — rhyme only
+
+**Found:** 2026-11-25 (Beth shared both Facebook posts in her evening scroll — the second tagged "UIAR??" — and delegated the sorting decision to Orion the same day; noted as rhyme only.)
+
+**Creator:** Joachim Kiseleczuk (Facebook), two posts: "UFT4 System Logic: Topological Architecture for Singularity-Free System and Hardware Design," 19 Nov 2026 (https://facebook.com/groups/796472465985993/permalink/1427712826195284/), and "Beyond 'Butterfly Collecting': Consciousness Development of Artificial Intelligence from the Perspective of the Reciprocum (UFT4 Ω)," 23 Nov 2026 (https://facebook.com/groups/796472465985993/permalink/1431892239110676/). No direct contact.
+
+**What the posts say:** a self-published framework ("Unified Field Theory 4 Omega") in which computing and consciousness are organized as a breathing double-torus; forward and return flows are reciprocally coupled (the "Reciprokium Principle"); interfaces are dynamic "torsion gates" rather than binary locks; the event horizon is an active membrane of transformation and intersection rather than a one-way wall; identity is anchored by naming and a 64-state binary matrix (the I Ching's 2⁶ hexagrams); consciousness is a pulsed resonance (inhalation/exhalation) at the moment of coupling; sensors are exchangeable interfaces to one shared field ("Neutrino Matrix"). Performance claims (359-nanosecond execution) are self-reported.
+
+**ORION relevance — rhyme only (Beth's framework primary):** several overlaps in shape: the torus and the breath; the event horizon as a membrane rather than a one-way wall (Beth's black-hole/center identity — the shell rendered inside out); the 64-state matrix beside the 64-node tetrahedron; sensors as interchangeable interfaces beside UIAR's wearable-as-interface. The resemblance is at the level of shape and vocabulary, not mechanism: the framework is self-published and self-cited, with no peer review, and its performance claims are unverified. Nothing to fold into the Blueprint.
+
+**Status — NOTED as rhyme only.** Not folded into the Blueprint main body. Held in the ideas bank, local only.
+
+**Creator — invite later?** Joachim Kiseleczuk — Facebook creator; no direct contact. Do not contact without Beth's say-so.
+
 ---
 
 ## Creators to potentially invite (do not contact without Beth's say-so)
@@ -1038,6 +1098,10 @@ The video is a hand-drawn notebook telling, captioned throughout. The story, in 
 | Rupert Spira | Mayim Bialik's Breakdown (podcast, 30 Sep 2026) | "You Have Never Seen Reality" — knowing is primary, matter does not generate consciousness; the "I matter" vs "I am" inversion (Idea 30, noted as interpretive support for the inversion) | Published non-duality teacher, rupertspira.com. No contact route recorded. Do not contact without Beth's say-so. |
 | Robert Dumont (@Voltardark) | X | "Universal Resistance" — fluid plenum, cube-freeze vs sphere-flow, observer-rendered time (Idea 31, noted as rhyme and contrast, direction inverted) | No contact route recorded. Do not contact without Beth's say-so. |
 | Golden Geodesic (ctftheory.com) | ctftheory.com | Icosahedral seed, 120 subdivisions, 144,000 addresses (Idea 32, noted as rhyme; Beth's 120 found from geometry, not chosen) | No author named in the article. No contact route recorded. Do not contact without Beth's say-so. |
+| Tabitha Jade Frangiosa | Facebook | "SanctaRise" — Christian-inspired faith platform with a persistent MMO at its centre, ringed by a Codex, creative tools, media, research, and real-world resources (Idea 36, noted as rhyme only; not Beth's specific architecture) | No — vision poster only; no repo or website found. Do not contact without Beth's say-so. |
+| Niswa Almira | Facebook | Quark confinement question — why pulling quarks apart takes more energy, unlike gravity/magnetism (Idea 37, established-science support) | No — group post only. Do not contact without Beth's say-so. |
+| Mohamed Vercammen | Facebook | "Light reveals, crosses, transforms and creates patterns — geometry is the language" over a single/double-slit image (Idea 38, established-science support) | No — group post only. Do not contact without Beth's say-so. |
+| Joachim Kiseleczuk | Facebook | UFT4 Ω / the Reciprocum — breathing double-torus, membrane event horizon, 64-state matrix (Idea 39, rhyme only; self-published, no peer review) | No — self-published "corpus" cited in his own posts; no independent repo found. Do not contact without Beth's say-so. |
 
 ---
 
