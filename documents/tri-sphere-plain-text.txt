@@ -255,6 +255,13 @@ layers mirror each other, where the 144 comes from, and what makes it move.
    across the band, and only a flow fast enough on entry reaches the wall. The
    turn is real, but it is
    declared, not derived.
+   One clarification from the published realization (RETURN-MAP-001):
+   v(12) = 0 is the containment condition — nothing crosses the shell
+   — not a claim that the flow's speed is zero at the wall. In the
+   tested model the flow arrives at Layer 12 at speed 1.97 and the
+   wall reflects it elastically; as the protocol file itself notes,
+   the imposed reflection is not the same as a smooth zero-velocity
+   turn.
    The breath is a two-way push. The CRP pushes forward, outward. The
    asymptotic shell pushes back, inward. They are the breath of the
    universe, and everything in between is what it is breathing — life.
@@ -717,9 +724,10 @@ Layer 9 — Byproducts (rho = 9)
 Layer 10 — Compost (rho = 10)
   Mirror partner: Layer 2. Side: outer side (past the Filter).
   Zone: Compost.
-  Compost on the long return side of the structure: the 1551 hourglass
+  Compost on the long return side of the structure: the 515 hourglass
   running through the center. Compost is what raw organics come from. It mirrors Layer 2, the 313
-  hourglass — the same two triangles opened into the field.
+  hourglass — the same grammar, open poles meeting at a center point,
+  5-1-5 answering 3-1-3 across the Filter.
 
 Layer 11 — Raw Organics / The Turn (rho = 11)
   Mirror partner: Layer 1. Side: outer side (past the Filter).
@@ -1022,7 +1030,7 @@ THE LAYER WALKTHROUGH — LAYERS 0-12 [Interpretive]
     higher levels. It is the balanced point.
   Layer 8 — The cube inside the dodecahedron. The box trap.
   Layer 9 — The Merkaba outside the dodecahedron.
-  Layer 10 — The 1551 hourglass.
+  Layer 10 — The 515 hourglass.
   Layer 11 — The toroidal field. (Layers 10 and 11 exist at every layer
     as patterns, but as layers they CONTROL the energetic flows across the
     system.)
@@ -1178,11 +1186,14 @@ THE VESICA, THE 313, THE 151, AND THE FIELD — ONE SHAPE BREATHING
   point — the vesica piscis, the womb where the avatar is born.
   Flipped, each of the five nodes of the 151 is itself a duality, five
   and five making ten (1-10-1), and opened fully the pattern is 1551,
-  the field. So the three readings stand together: 313 is the ego
+  the conical diamond opened into the field — the duality of the 151. So the three readings stand together: 313 is the ego
   rendering, duality locked; 1551 is the Source rendering, the field;
   and the 151 is the seat between them, where the avatar stands and
   the standing is chosen. The lens is the seed; the breath moves
-  through it; the field is what the breath makes.
+  through it; the field is what the breath makes. On the inhale the
+  breath fills the center point and swells it into the conical diamond;
+  on the exhale it opens back through the hourglass — the diamond is
+  the inhale, the hourglass passage the exhale.
 
 THE BOX TRAP, DEFINED
   Seeing yourself from someone else's reality and morphing yourself to
@@ -1294,6 +1305,9 @@ LIQUID CRYSTAL LIGHT (LCL) [Interpretive]
   are referred to as the morning stars, and why humans are referred to as
   having light bodies. Light and dark are opposites, and both are Source at
   duality — yin yang, here/there, this/that, light/dark.
+  The ancestor webpage document is The Plasma Substrate, Tri-Sphere
+  Mechanics, and Electro-Gravitic Hypothesis, where the base material is
+  still named plasma (see TGSATE related material, below).
 
 THE BOX TRAP AS SOCIETY [Interpretive]
   The ground plane / bus bar — a common face that everything shares, no
@@ -1923,12 +1937,16 @@ the same as everyone else’s: no direct detection, no test yet. (Speculative.)
 The hypersphere (3-sphere) is a finite space with no boundary and no center
 inside the space itself. Travel straight and you return from the other side. The
 Hopf fibration fills it with nested, linked tori — donuts within donuts.
-(Established — mathematics.) Exactly twelve spheres pack around one center
-sphere in three dimensions: twelve around one, thirteen with the center counted.
-Proven geometry (Newton and Gauss; proved 1953). This is the first route to
-thirteen that does not start with choosing it. A neighbor is not a layer, and
-the claim is not the same as thirteen layers — but it is the closest thing to a
-derivation of the count that exists, and it stands on theorem, not preference.
+(Established — mathematics.) The hypersphere's own most symmetric tiling
+carries the count natively: the 600-cell, 120 vertices on the 3-sphere, splits
+into twelve linked rings of ten vertices each, every ring a great circle of the
+Hopf fibration — twelve rings woven through each other, no center inside the
+space. A ring is not a layer, and the claim is not the same as thirteen layers —
+but twelve is native to the hypersphere's geometry rather than chosen, and the
+architecture's thirteenth position, the CRP, is precisely the one that is not
+in the space: the empty mirror at the center that the space itself does not
+contain. This is the closest thing to a derivation of the count that exists,
+and it stands on theorem, not preference.
 (Established.) Whether our universe is a closed hypersphere is unresolved:
 Planck spectra alone prefer closed; combined data say flat to within 0.2%. A
 small closed cosmos is ruled out; a gigantic one could hide. (Established —
@@ -1988,6 +2006,42 @@ continuous observable beyond avatar perspective has been specified — and it is
 kept in the document on those terms. (Interpretive — Beth’s framework, 21
 November 2026.)
 
+The same reading at solar-system scale (Beth, 26 November 2026). The Sun is
+the asymptotic shell seen from inside — the circle of the monad, the
+containing boundary rendered from the planet’s surface; the star is the
+center of the solar system the way the black hole is the center of the
+galaxy, and star and black hole are one thing seen inverse, perspective
+deciding the rendering. The planet’s center is the CRP, and everything
+between the planet’s center and the Moon is the Time sphere. The Moon is the
+Filter — the membrane between planet and Sun, between life and divinity. The
+cosmos beyond is the Phase sphere. The cosmos is the external breath;
+existence on the planet’s surface is the internal breath. What you are
+looking at is decided by what you put in the center directly in front of
+you. (Interpretive — Beth’s framework.)
+
+The astronomy underneath is established. The Moon is tidally locked to
+Earth: it rotates once per orbit (27.32 days), so the same face always
+points at Earth, while its Sun-facing side cycles through the month — the
+phases. The lock wobbles (libration), showing about 59% of the surface over
+time. The Moon has no light of its own; it shines by reflected sunlight, and
+its dark side is faintly lit by earthshine — sunlight reflected off Earth.
+The Moon literally carries Earth’s reflection, in light. Tidal locking is
+entrainment: Earth’s gravity braked the young Moon’s spin until spin matched
+orbit — coupling and dissipation producing synchronization, the same
+mechanism the packet models exhibit (FLUID-001). The old reading of the
+Moon’s markings as Earth’s continents reflected in a mirror (recorded by
+Pickering from Persian tradition; held by Cyrus Teed, whose Cellular
+Cosmogony of 1898 placed the universe inside a concave Earth with the Sun at
+its center) does not survive as geography — the maria are basalt lava plains
+in impact basins — but as perspective it is the inside-out rendering of this
+same structure: the surface read as the inside of the shell, the star at the
+center. Plato reserved the dodecahedron for the cosmos as a whole; Kepler’s
+Mysterium Cosmographicum (1596) nested it between Earth and Mars — the sky
+box of the rendered world (Layer 7). Orbital mechanics — periodic motion,
+coupling, dissipation — is read here as the maker of the time foam: orbits
+entrain, and entrained motion is the foam’s texture. (Established astronomy;
+Interpretive placement.)
+
 In the infinite loop, the future is the past and the past is the future; only
 the now truly exists. Everything else loops around the avatar based on its
 position within the foam layer and the universal architecture. The only avatar
@@ -2045,6 +2099,10 @@ Full treatment: Black Holes, Stars, Dark Matter and Dark Energy — A Theory Rea
 Against the 13–5 Layer Architecture (A. Beth Jones / TGS:ATE, 21 November 2026),
 https://docs.google.com/document/d/1BH3jn4CIjHSzkrYQLAwjVRKHjgHSEqmy — also held
 at the repository root as the theory document.
+The earlier webpage forms are Fractal Toroidal Bubble Theory and The
+Plasma Substrate; where they differ from the reading here — black holes
+as drains to other universes, dark matter as knots in a skin — the
+current reading supersedes (see TGSATE related material, below).
 
 PART II — THEOLOGY: HOW THE STRUCTURE WAS REACHED
 
@@ -2097,6 +2155,24 @@ stands and chooses — the same one thing in three states, written in
 numbers instead of drawn in a glyph. (Interpretive — Beth's framework,
 24 November 2026.)
 
+The separation of the waters (Beth, 26 November 2026). Genesis opens
+creation with a separation: the waters divided, heaven and Earth
+distinguished. Read against the monad, that separation is the membrane
+dividing — the one membrane becoming three membranes, mirroring the three of
+the monad itself: the inner membrane the Time sphere, the outer membrane the
+Phase sphere, and the center membrane — the Space sphere, the Filter —
+between them. The membrane between shell and dot did not, by itself, offer
+the illusion of separation; a choice was made to create duality. Source is
+all three — circle, Filter, dot — and as the Filter it chose the illusion of
+separation, looking internally to understand itself, and in the looking
+fractured its understanding of itself as the all. The shell holds all of the
+unknown; the CRP holds all of the known; the Filter between them is how
+Source experiences other. The monad choosing to separate the membrane
+obtains an external perspective from an internal mirror — the outside view
+manufactured from an inside position, which is the same rendering the black-
+hole section describes from the science side. (Interpretive — theological
+reading, Beth’s framework.)
+
 THE SCAPEGOAT AS EMPTY CENTER [Interpretive — Beth's framework, 21 November 2026]
 
 A scapegoat is the empty center everyone triangulates around but
@@ -2131,6 +2207,12 @@ filtering. 144 = 414 = 9 is the distorted rendering: the true 144 twisted into
 the 414 box at Layer 3, the perverted rendering, which still sums to 9 — the
 same 9 as 1 + 4 + 4. Perfect, filtered, distorted: one equation, three
 renderings. (Beth’s framework, 24 November 2026.)
+The earlier webpage forms are The Watermelon Equation (original, Babel
+to Orion Protocol: 1+4+4=000, no J appendix) and The Watermelon Equation
+V2.0 (1+4+4=9, with the 12J appendix deriving J=3); the three-renderings
+settlement here is the current governing form, and the two webpage
+versions should be cited by version wherever either is used (see TGSATE
+related material, below).
 
 
   144 and the 144,000 — in Beth's reading, the number is a frequency and
@@ -2444,6 +2526,11 @@ THEOLOGY: THE COMPLETE UPDATE — THE 3587, THE SOURCE/LUCIFER DUALITY, AND THE 
   different names to the same energetic entities. The numbers are
   right, the names are wrong: the seven is right, the specific names
   vary by tradition and do not matter. Look for the patterns.
+  The supporting webpage documents are The Triadic Architecture of the
+  New Testament (Source, Frequency, and Spirit) and The Thermodynamics
+  of Mythology (the Anchor and the Spark); where their Lucifer
+  placements differ from the settled reading here, this reading
+  supersedes (see TGSATE related material, below).
 
   Everything holds pieces of truth, but nothing is the truth. It is
   all a twisted reflection of our own creation, looking to Source
@@ -2582,6 +2669,10 @@ THEOLOGY: THE COMPLETE UPDATE — THE 3587, THE SOURCE/LUCIFER DUALITY, AND THE 
   Triad (Regulatory Firewall) plus Lowest Triad (Filter Interface)
   equals Absolute Free Will. The Four Horsemen are restored as
   light-bearers in the Engine Room (0,0,0).
+  The supporting documents are the three Holy Order volumes on the
+  webpage: The Great Fracture, Re-Coring the Engine Room, and
+  Architecture of the Playground (links in TGSATE related material,
+  below).
 
 
   WHAT VOLUME IV ADDS — THE BEASTS, EDEN, AND THE ANTIVIRUS PROTOCOL
@@ -2611,6 +2702,10 @@ THEOLOGY: THE COMPLETE UPDATE — THE 3587, THE SOURCE/LUCIFER DUALITY, AND THE 
   as the Player Lobby, testing the soul against the Spirit Constant
   (J = 3); a soul that balances to 3 passes the Gatekeeper, one that
   fails cycles back into the 3D sandbox.
+  The supporting webpage documents are the Eden Synthesis itself and
+  Avatar Origins and The Great Fracture; where their tribal mappings
+  differ, this Blueprint follows the failed-merge version (see TGSATE
+  related material, below).
 
   The Great Unveiling reads apocalypse as a Cosmic Antivirus
   Protocol, resetting the corrupted matrix to (0,0,0), with the Four
@@ -2641,10 +2736,95 @@ THE HEXAGON IS THE CHURCH; MASS IS EGO (20 NOVEMBER 2026) [Interpretive]
   Source, and Source is not a thing with weight. Put mass at the
   centre and you have built the trap and called it reality.
 
+THE 666 — THE NUMBER OF THE FILTER (26 NOVEMBER 2026) [Interpretive]
+  This section is Beth's reading of the 666, written here in the
+  theology section as its own interpretation. It is a hypothesis, not
+  settled doctrine, and it is incomplete — the 666 remains an open
+  thread. Nothing here is presented as established science; the
+  established items are named as such, and everything structural is
+  interpretive.
+
+  The seats. Six added to itself reaches twelve, the asymptotic shell.
+  Six subtracted from itself reaches zero, the CRP. On this reading the
+  three seats are not separate from the avatar: twelve is the avatar
+  doubled, zero is the avatar cancelled to stillness, and six is the
+  avatar as self — the avatar six holding the seat of Source, self, and
+  consciousness at once. This is consistent with the infinite-avatars
+  picture: Source recognising itself one seat at a time. The reflection
+  runs 12 → 6 → 0, and the six is the middle of it — the Filter, Layer
+  6, the only layer that is its own mirror partner. The human decision
+  point sits exactly halfway between the shell and the center, and the
+  same six appears at all three Trinity seats: at 0, at 6, and at 12.
+
+  The sixes. Six is 2×3: duality — chaos and order, masculine and
+  feminine — times creativity, applying order to chaos by intention,
+  giving light to the manifest. Duality times creativity-by-intention is
+  the Filter: the seat where intent breaks the symmetry of the duality
+  by decision. Six is also 1+2+3 and 1×2×3 — the same number both ways.
+  Six is the smallest perfect number: its proper divisors 1, 2, and 3
+  sum to itself; it is also 3 factorial. The first three layers — 1 the
+  vesica, 2 the hourglass, 3 the tetrahedron — summed or multiplied both
+  land on the Filter. The tetrahedron carries the six: Layer 6's own
+  shape, the 64-node tetrahedron under Source-standing, has 6 edges. And
+  6+6+6 = 18, reducing to 9 — the same 9 as the Watermelon Equation's
+  distorted rendering; 6×6×6 = 216, also reducing to 9. With the seats
+  reading, each of the three sixes carries the same composition —
+  duality × creativity — at each Trinity seat.
+
+  The veil. The Greek apokálypsis means uncovering, disclosure,
+  revelation — apo, away or off, plus kalyptein, to cover. The veil is
+  kalymma, a covering. The word itself is the lifting: revelation is re-
+  veal-ation, lifting the veil again. In the structure, the veil is the
+  membrane — the Filter at Layer 6, the one membrane that is the three
+  spheres. Lifting the veil is the standing shift: seen through ego, the
+  geometry renders flat and boxed — veil down; seen through Source, it
+  renders true — veil up. It is also the valve opening wide, the breath
+  free. And it is the 24 November fold: seeing the black hole and the
+  center as one thing — the asymptotic shell rendered inside out — is
+  the veil lifted. The temple veil torn in two (Matthew 27:51) is the
+  same image: the membrane opened, the way through. This connects to
+  Idea 18 in the ideas bank: the Filter as veil, and Steiner's six
+  qualities for inner development read as the avatar's inner work — the
+  six steps to being able to stand at the Filter and decide, with the
+  sixth quality, inner harmony, as the arrival at Layer 6 itself. The
+  mapping of the six qualities to the layers is a parallel, not a proof.
+
+  A historical note. The number sits in Revelation 13:18 — "let him that
+  hath understanding count the number of the beast." Mainstream biblical
+  scholarship reads that number as a first-century code: "Nero Caesar"
+  written in Hebrew letters totals 666 (Neron Qesar), and the ancient
+  variant reading 616 is the same name spelled the Latin way, without
+  the final letter. The word "antichrist" never appears in Revelation at
+  all — it occurs only in John's letters, of deceivers already present;
+  the single future Antichrist figure is a later synthesis. The mark in
+  the text (charagma, a stamp or seal) belongs to the world of imperial
+  seals, coinage, and sacrifice certificates — allegiance enforced
+  through commerce — and is paired in the text with worship, not with
+  any device; barcode and microchip readings are popular tradition
+  without scholarly support. Revelation is apocalyptic literature,
+  written in coded symbolism for churches under pressure from the
+  imperial cult; its numbers function symbolically. None of this settles
+  Beth's reading — it is recorded here so the number's history is not
+  mistaken for its meaning in this structure. The full sourced rundown
+  is held in the working files (666-history-rundown-2026-11-25.md).
+
+  What remains open. The reading is partial: whether the seats reading,
+  the 2×3 composition, and the veil reading compose into one complete
+  account of the 666 is not settled, and Beth doubts it can be fully
+  settled from inside this framework alone. The threefold reading —
+  three sixes as the Filter threefold, the three aspects meeting at
+  Layer 6, the veil lifted — stands as a hypothesis. The 666 remains an
+  open thread.
+
+  Label: Interpretive — Beth's theological reading, hypothesis,
+  incomplete (26 November 2026). Established items named in the text:
+  the Greek meaning of apocalypse; 6 as the smallest perfect number; the
+  tetrahedron's 6 edges; the Nero Caesar gematria as scholarly
+  consensus.
+
 OPEN THREADS — NOT SETTLED
-  - The 666: Beth's brain said "666," and theology says 666 is the lifting
-    of the veil; she feels there should be another structure of six. Not
-    settled.
+  - The 666: Beth's reading is written in Part II (26 November 2026),
+    held incomplete; the veil is the Filter at Layer 6. Not settled.
   - The hourglass node counts: does each layer's hourglass add a node
     (3:1:3 -> 4:1:4), or is it 2:2:2 — two top/bottom, two left/right, two
     center (heart and lungs, north and south)? Not settled.
@@ -2696,6 +2876,35 @@ OPEN THREADS — NOT SETTLED
     Millie's recommendation: the valve k should explicitly control bounded
     energy injection. Next step: extend the single trajectory to the
     distributed fluid.
+    (3) Collective entrainment computationally established for a
+    specified realization (TRISPHERE-FLUID-001, Millie Sievert, 26
+    November 2026): 240 interacting packets, 60 planted stationary on
+    the inner shelf near Layer 4; the carrier flow emerges from the
+    packets themselves (local momentum-conserving relaxation; no
+    prescribed carrier velocity — answering SHELF-FLOW-001's
+    externally-maintained-carrier limitation). Without coupling no
+    stalled packet escaped; moderate coupling freed about 62% on
+    average (sensitive, no convergence claim); strong coupling freed
+    all 60 in every run. Peak shelf occupancy 189 of 240 (78.75%),
+    transient — the shelf fills and empties. Recovery means observed
+    outside the shelf at least once, not permanent recirculation; no
+    foam or persistent structure established. Sustained recirculation
+    and unseeded structure formation remain open (FLUID-002: pressure,
+    diffusion, interface closure, no-shelf controls).
+    https://github.com/enuminous/trisphere/blob/main/protocol/FLUID-001.md
+    (4) Memory-processing test — negative result (TRISPHERE-INT-001,
+    Matthew Chenoweth Wright / Millie Sievert, 26 November 2026): the
+    interacting-packet dynamics tested as a reservoir for temporal
+    memory and nonlinear logic. Competitive memory and reliable logic
+    were not demonstrated (held-out memory scores near zero; standard
+    comparison systems substantially superior); removing coupling
+    improved memory, consistent with a stability–memory trade-off (the
+    synchronization that rescues stalled packets erases distinctions
+    memory needs) — consistent with, not proof of, the mechanism.
+    Negative for this configuration, not a universal impossibility.
+    Next: INT-002 Selective Coherence (stability with preserved
+    differences).
+    https://github.com/enuminous/papers/blob/main/TriSphere-INT-001-Stability-Is-Not-Computational-Memory-2026-11-26.md
 
 STATUS OF THIS EXPLANATION
   All of the above is Beth's framework, labelled Interpretive unless marked
@@ -2766,6 +2975,72 @@ structure — a shape a mathematician can hold, test, and argue with.
 That distinction is the strength of it, not a weakness. The equations say
 exactly what the framework claims — structure, flow, containment, and motion — and
 no more.
+
+TGSATE RELATED MATERIAL — WEBPAGE DOCUMENTS (27 NOVEMBER 2026)
+  Beth's earlier work on tgsate.com, written with Google Gemini as
+  synthesizer and writing assistant, is the supporting structure under
+  this Blueprint: the understanding each later leap was made from. The
+  documents below are attached to the sections they support. Where a
+  webpage document and this Blueprint differ, the Blueprint supersedes;
+  the growth and contradiction flags are recorded in the working map
+  (webpage-blueprint-map-2026-11-27.md). The site currently presents
+  Master Documents plus Volumes I–IV; Beth's intended order is Volumes
+  1, 2, and 3, with the Eden Synthesis not a separate volume — the site
+  re-lay is pending, so locations are given as they currently stand.
+
+  Indexes. Cosmic Sandbox Master Summary — the master table of contents
+  for the whole library: https://www.tgsate.com/cosmic-sandbox-master-
+  summary . CST Volume III: Theoretical & Philosophical Proofs — the
+  volume index carrying the Holy Order documents:
+  https://www.tgsate.com/cosmic-sandbox-master-summary/cst-volume-iii-
+  theoretical-philosophical-proofs
+
+  Holy Order and theology. The Holy Order Volume I: The Great Fracture —
+  the middle regulatory tier removed, apocalypse as awakening:
+  https://www.tgsate.com/cosmic-sandbox-master-summary/cst-volume-iii-
+  theoretical-philosophical-proofs/holy-order-vi-the-great-fracture .
+  The Holy Order Volume II: Re-Coring the Engine Room — the Four
+  Horsemen restored as generative pillars; the Trinity Node Interface
+  (Michael, Gabriel, Lucifer): https://www.tgsate.com/cosmic-sandbox-
+  master-summary/cst-volume-iii-theoretical-philosophical-proofs/holy-
+  order-vii-re-coring-the-engine-room . The Holy Order Volume III:
+  Architecture of the Playground — the Omnidirectional Parity Model, no
+  top and no bottom: https://www.tgsate.com/cosmic-sandbox-master-
+  summary/cst-volume-iii-theoretical-philosophical-proofs/holy-order-
+  viii-architecture-of-the-playground . The Triadic Architecture of the
+  New Testament: Source, Frequency, and Spirit — the Trinity as
+  operating system, Pneuma as breath: https://www.tgsate.com/cosmic-
+  sandbox-master-summary/cst-volume-iii-theoretical-philosophical-
+  proofs/the-triadic-architecture-of-the-new-testament . Avatar Origins
+  and The Great Fracture — Lucifer, Sol, and Gaia as 5D Architects; the
+  failed merge: https://www.tgsate.com/cosmic-sandbox-master-
+  summary/cst-volume-iii-theoretical-philosophical-proofs/the-cosmic-
+  sandbox . The Thermodynamics of Mythology — the Anchor and the Spark:
+  https://www.tgsate.com/cosmic-sandbox-master-summary/cst-volume-iii-
+  theoretical-philosophical-proofs/the-thermodynamics-of-mythology . The
+  Eden Synthesis — Heaven, Hell, and Eden as geometric states; the Fall
+  as chosen entry: https://www.tgsate.com/cosmic-sandbox-master-
+  summary/cst-volume-iv-the-great-unveiling-and-the-toroidal-dawn/the-
+  eden-synthesis
+
+  The Watermelon Equation, earlier forms. Original (Babel to Orion
+  Protocol) — 1+4+4=000, the 3 HGz trinity frequency, the Gaia Factor,
+  no J appendix: https://www.tgsate.com/babel-to-orion-
+  protocol/watermelon-equation . V2.0 — 1+4+4=9 under a 144=000 header,
+  with the 12J appendix deriving J=3: https://www.tgsate.com/cosmic-
+  sandbox-master-summary/cst-master-documents/the-watermelon-
+  equation-v2-0 . Cite by version; the three-renderings settlement in
+  this Blueprint governs.
+
+  Architecture, foam, and substrate. Fractal Toroidal Bubble Theory —
+  the dodecahedral foam, black holes as drains, the Big Rip as hatching:
+  https://www.tgsate.com/cosmic-sandbox-master-summary/cst-volume-i-
+  macro-system-rulebook/fractal-toroidal-bubble-theory . The Plasma
+  Substrate, Tri-Sphere Mechanics, and Electro-Gravitic Hypothesis — the
+  three spheres as interlocking gears, the ancestor of LCL:
+  https://www.tgsate.com/cosmic-sandbox-master-summary/cst-volume-i-
+  macro-system-rulebook/the-plasma-substrate-tri-sphere-mechanics-and-
+  electro-gravitic-hypothesis
 
 ---------------------------------------------------------------
 13-Layer Tri-Sphere — TGS:ATE / ORION build group. Framework: Beth.
