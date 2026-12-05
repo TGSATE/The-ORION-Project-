@@ -1,6 +1,6 @@
 # Live documents
 
-These are the always-current versions of the TGS:ATE / ORION living documents. The files in `documents/` are snapshots of the same documents as of the latest push — when in doubt, follow the links below.
+These are the always-current versions of the TGS:ATE / ORION living documents. The files in `documents/` are snapshots of the same documents as of the latest push (5 December 2026) — when in doubt, follow the links below.
 
 - **The Universal 13-Layer Tri-Sphere Blueprint** (the universe track) — https://docs.google.com/document/d/1I5enZeXyvjFy0pVPHwT70JTCAn0XXgt0/edit
 - **The ORION Project Build** (the build track) — https://docs.google.com/document/d/1zR1vXVAF8owPAH4aa0ydyhmy9sb5krTI/edit
@@ -8,6 +8,14 @@ These are the always-current versions of the TGS:ATE / ORION living documents. T
 - **Blueprint as plain text (for AI)** — https://tri-sphere-text.abethjones.workers.dev/
 - **Blueprint image deck (PDF)** — https://drive.google.com/file/d/1xbSDEcffS8WoEYKfQBnPzQaIONam_hoA/view?usp=drivesdk
 - **Black Holes, Stars, Dark Matter and Dark Energy** (theory, 21 November 2026) — https://drive.google.com/file/d/1BH3jn4CIjHSzkrYQLAwjVRKHjgHSEqmy/view?usp=drivesdk
+- **TriSphere Prototype Simulator — Model Specification** (the Spec) — https://drive.google.com/file/d/1Ajw-ss0aNZPIG2YZgruOFmTccbNZNgW-/view
+- **TGSATE/ORION Proved Theorems — Standing Record** (verified results, §1–§14) — https://drive.google.com/file/d/172Gn9vehHenR-q64MEGly_aLxY7MfdKm/view · snapshot: `documents/orion-proved-theorems.md` in this repo
+- **Growth Rule Translation Table** (for Matthew and Millie) — https://drive.google.com/file/d/1ibq-bcyBCR_87l6y-XNUaTjvNIiSceZw/view · snapshot: `documents/growth-rule-translation-table-matthew-2026-12-02.md`
+- **Watermelon Equation / J=3** (for Matthew and Millie) — https://drive.google.com/file/d/1HeG9Nkeo2At-jwm6yXFkP1YnFzPpVDpa/view · snapshot: `documents/watermelon-equation-j3-for-matthew-millie-2026-12-03.md`
+- **Millennium Prize Packet** — https://drive.google.com/file/d/1WMUKzuSrr5GSmRPOnZ7tT6XfybIXgpUA/view · snapshot: `documents/millennium-prize-packet-2026-12-01.md`
+- **The Ascent — ORION Education Hub Brief** — https://drive.google.com/file/d/10xndSoyuA4-iFLSnHKuoYOxp8ZYxvDui/view · snapshot: `documents/ascent-education-hub-brief-2026-12-04.md`
+- **Millie Requested Materials** — https://drive.google.com/file/d/1zdpbr4b_wlJnLggbK81A2YZsa-IMMKGW/view · snapshot: `documents/millie-requested-materials-2026-12-03.md`
+- **ORION: The First Breath — Starter Sandbox Design** — https://drive.google.com/file/d/11WnS0eoztrYxrnJr0LKnFEYeQrQqBzpt/view · snapshot: `documents/orion-first-breath-synopsis-starter-sandbox-2026-12-02.md`
 - **ORION Global Project** (overview) — https://www.tgsate.com/orion-global-project
 - **Ghostwriter in the Mirror** (live app) — https://ghostwriter-mirror.abethjones.workers.dev/
 - **Ideas bank** — `ORION-Ideas/orion-ideas-bank.md` in this repo
@@ -28,6 +36,15 @@ Work by **Matthew Chenoweth Wright** (Monolithic LLC) and his AI **Millie**, pro
 - [Can Space Be Made of Quantum Connections?](https://github.com/enuminous/papers/blob/main/Can-Space-Be-Made-of-Quantum-Connections-2026-11-26.md) — Matthew's quantum-gravity program (QG-003–018): quantum connections, decoherence without selection, reciprocal matter–geometry feedback.
 - [EFMW Quantum Gravity: microscopic constraint obstruction (QST-001–QG-030)](https://github.com/enuminous/papers/blob/main/EFMW-Quantum-Gravity-Microscopic-Constraint-Obstruction-QST-001-QG-030-2026-11-27.md) — consolidated synthesis: conventional benchmarks pass; a strictly positive quadratic Hamiltonian provably cannot preserve the constraint surface (QG-030). Exploratory, not peer reviewed.
 - [Starting and Sustaining the TriSphere Oscillator](https://github.com/enuminous/papers/blob/main/Starting-and-Sustaining-the-TriSphere-Oscillator-2026-11-24.md) — oscillator / Equation-10 paper (Nov 24, 2026).
+
+### Post-November 27 results (recorded in the Proved Theorems standing record)
+
+- [ORION-MMP-002: Representation, Recognition, and Symmetry](https://github.com/enuminous/papers) — five analytical theorems under explicit assumptions (observer stabilizer criterion; observer symmetry obstruction; fiber factorization / the Representation Trap; minimum supplementary recognition alphabet; continuation descent). Full conceptual/research credit to A. Beth Jones — TGS:ATE / ORION, stated at the top of the paper. Not peer reviewed or Lean-certified; no Millennium claim.
+- [ORION-002 Lean formalization](https://github.com/enuminous/trisphere) — 14 Lean theorems passing the kernel, no sorry (formal correctness of the specified definitions only, not empirical validation). Independent replay outstanding.
+- [SD-001A / SD-002 (Filter geometry)](https://github.com/enuminous/papers) — 64 configurations from six antipodal icosahedron axes (count verified; natural tetrahedral embedding contradicted); Layer 5 binary and Layer 6 quaternary surrogates exactly graph-isomorphic (64 configurations, 2,016 pairs); no symmetry-invariant pairing — avatar intent at the seam is the selector.
+- [WE series (WE-002 – WE-005)](https://github.com/enuminous/papers) — Watermelon Equation experimental program: saturating feedback generates a stable kick (conditional); the floor of 3, the 0.09 threshold, and the area of 144 remain underived; five emerges from the information rather than being inserted; hidden layers generate exact exponential memory; reversible confinement in base 888; minimum residual memory characterized. Exploratory/surrogate labels throughout.
+- [AUT-002 — Monolithic Autonomy](https://github.com/enuminous/Autonomy) — an agent that can accept, refuse, defer, or withdraw from an authorized task (1,728 decision simulations, 1,944 authorization stress tests, 15 unit tests, zero unauthorized effects). Permission no longer implies obligation; personhood and free will not established.
+- [ORION Game (playable build)](https://github.com/enuminous/Orion-Game) — the Singularity Room and destinations built from the Starter Sandbox Design; live at https://enuminous.github.io/Orion-Game/ . Beth's December 5 rulings (portal doors, assistive framing, theology) implemented on the main branch; provisional numbers labeled as such.
 
 ### TriSphere prototype and tokamak analogue
 
