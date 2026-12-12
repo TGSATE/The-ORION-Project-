@@ -1,6 +1,6 @@
 # Live documents
 
-These are the always-current versions of the TGS:ATE / ORION living documents. The files in `documents/` are snapshots of the same documents as of the latest push (5 December 2026) — when in doubt, follow the links below.
+These are the always-current versions of the TGS:ATE / ORION living documents. The files in `documents/` are snapshots of the same documents as of the latest push (12 December 2026) — when in doubt, follow the links below.
 
 - **The Universal 13-Layer Tri-Sphere Blueprint** (the universe track) — https://docs.google.com/document/d/1I5enZeXyvjFy0pVPHwT70JTCAn0XXgt0/edit
 - **The ORION Project Build** (the build track) — https://docs.google.com/document/d/1zR1vXVAF8owPAH4aa0ydyhmy9sb5krTI/edit
