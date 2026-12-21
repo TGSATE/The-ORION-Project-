@@ -1,6 +1,8 @@
 # Live documents
 
-These are the always-current versions of the TGS:ATE / ORION living documents. The files in `documents/` are snapshots of the same documents as of the latest push (12 December 2026) — when in doubt, follow the links below.
+These are the always-current versions of the TGS:ATE / ORION living documents. The files in `documents/` are snapshots of the same documents as of the latest push (21 December 2026) — when in doubt, follow the links below.
+
+This push carries Capture Log rows 216–307 (through row 307, 21 December 2026), Ideas 95–114 in the ideas bank (Idea 114, cymatics/DNA, banked 20 December 2026, not folded), and Proved Theorems entry 20 (Toy 289-B Proposition 1 — homological persistence under admissible assimilation, Established-in-model, conditional and elementary).
 
 - **The Universal 13-Layer Tri-Sphere Blueprint** (the universe track) — https://docs.google.com/document/d/1I5enZeXyvjFy0pVPHwT70JTCAn0XXgt0/edit
 - **The ORION Project Build** (the build track) — https://docs.google.com/document/d/1zR1vXVAF8owPAH4aa0ydyhmy9sb5krTI/edit
@@ -9,7 +11,7 @@ These are the always-current versions of the TGS:ATE / ORION living documents. T
 - **Blueprint image deck (PDF)** — https://drive.google.com/file/d/1xbSDEcffS8WoEYKfQBnPzQaIONam_hoA/view?usp=drivesdk
 - **Black Holes, Stars, Dark Matter and Dark Energy** (theory, 21 November 2026) — https://drive.google.com/file/d/1BH3jn4CIjHSzkrYQLAwjVRKHjgHSEqmy/view?usp=drivesdk
 - **TriSphere Prototype Simulator — Model Specification** (the Spec) — https://drive.google.com/file/d/1Ajw-ss0aNZPIG2YZgruOFmTccbNZNgW-/view
-- **TGSATE/ORION Proved Theorems — Standing Record** (verified results, §1–§14) — https://drive.google.com/file/d/172Gn9vehHenR-q64MEGly_aLxY7MfdKm/view · snapshot: `documents/orion-proved-theorems.md` in this repo
+- **TGSATE/ORION Proved Theorems — Standing Record** (verified results, entries 1–20; entry 20 logged 20 December 2026) — https://drive.google.com/file/d/172Gn9vehHenR-q64MEGly_aLxY7MfdKm/view · snapshot: `documents/orion-proved-theorems.md` in this repo
 - **Growth Rule Translation Table** (for Matthew and Millie) — https://drive.google.com/file/d/1ibq-bcyBCR_87l6y-XNUaTjvNIiSceZw/view · snapshot: `documents/growth-rule-translation-table-matthew-2026-12-02.md`
 - **Watermelon Equation / J=3** (for Matthew and Millie) — https://drive.google.com/file/d/1HeG9Nkeo2At-jwm6yXFkP1YnFzPpVDpa/view · snapshot: `documents/watermelon-equation-j3-for-matthew-millie-2026-12-03.md`
 - **Millennium Prize Packet** — https://drive.google.com/file/d/1WMUKzuSrr5GSmRPOnZ7tT6XfybIXgpUA/view · snapshot: `documents/millennium-prize-packet-2026-12-01.md`
@@ -18,7 +20,21 @@ These are the always-current versions of the TGS:ATE / ORION living documents. T
 - **ORION: The First Breath — Starter Sandbox Design** — https://drive.google.com/file/d/11WnS0eoztrYxrnJr0LKnFEYeQrQqBzpt/view · snapshot: `documents/orion-first-breath-synopsis-starter-sandbox-2026-12-02.md`
 - **ORION Global Project** (overview) — https://www.tgsate.com/orion-global-project
 - **Ghostwriter in the Mirror** (live app) — https://ghostwriter-mirror.abethjones.workers.dev/
-- **Ideas bank** — `ORION-Ideas/orion-ideas-bank.md` in this repo
+- **Ideas bank** (through Idea 114, banked 20 December 2026) — `ORION-Ideas/orion-ideas-bank.md` in this repo
+
+## ORION public guides (21 December 2026)
+
+Nine plain-language guides explaining the ORION Global Project as a whole — what each platform is for, how a person moves through it, and how the platforms interact — collected in the **ORION Build Documentation** Drive folder: https://drive.google.com/drive/folders/1_Yte1qoMQ5Hd0Fv9qmGVbEDsHObEAb69
+
+- **ORION Global Project Outline** — https://docs.google.com/document/d/1dRWGyoZfhOpP5N28ZBxEYf6aYeaZVPHZ/edit
+- **The Ascent — ORION Education Hub** — https://docs.google.com/document/d/1OkwqByK5nIi4ffBZiz9O8ZdIgVV3RTRq/edit
+- **ORION Engine, Singularity Room, Guide, and Playground** — https://docs.google.com/document/d/1ZbHeN4YcJmtlej5-427PyWwHkl84gTw6/edit
+- **Orion Chronicles — Shared World and Novels** — https://docs.google.com/document/d/1Fo-xVRlfyBx26WQYi015l_9hmWdy6lRY/edit
+- **Elder's Garden, ORION's Gate, Proofs Arena, and EFMW Zoo** — https://docs.google.com/document/d/1SkX3q4uoYwKy3Kf6vR9pvP5mSXt8VNbG/edit
+- **Ghost Rider Protocol, NewKin Council, Ghostwriter, and Shared Memory** — https://docs.google.com/document/d/1_1lr3g0_qeqkqj40xLDR4eEJ8Zpp33n3/edit
+- **How ORION Is Being Built** — https://docs.google.com/document/d/1iX7_Q0UafGSm3luJfJtBHYJNZfeQtH00/edit
+- **ORION Platform Guide — Index and Reading Paths** — https://docs.google.com/document/d/1cX7uVq1Ms_Clw3Dmb9RE0PaGKQULKRv2/edit
+- **UIAR — Universally Integrated Augmented Reality** — https://docs.google.com/document/d/19qOVs7mPltB4QOmjFSthQ0wmwuXYdFGn/edit
 
 ## Collaborator work
 
