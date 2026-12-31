@@ -3,7 +3,7 @@
 **Framework:** TGSATE / ORION — Open Research Intelligence Optimization Network
 **Author:** Beth Jones
 **Compiler:** Orion, Compiler and Creative/UX Mirror
-**Status:** Released by the author for publication on 27 December 2026.
+**Status:** Released by the author for publication on 27 December 2026; latest addition released 30 December 2026.
 
 This library holds finished pieces compiled from the living TGSATE/ORION documents. Each piece is dated, authored, and labelled honestly: what is established, what was observed in a toy construction, what is interpretive, and what remains speculative. A paper here is a theoretical framework and a proposed programme of investigation unless it states otherwise. Nothing in this library claims a result that has not been earned.
 
@@ -12,6 +12,10 @@ This library holds finished pieces compiled from the living TGSATE/ORION documen
 1. **Standing, Recognition, and the Empty Centre** — *A Hyper-Model Account of Identity Preserved Across Transformation* (26 December 2026)
    How something can become something else without ceasing to be itself: a distinguishable standing, recognition of what crossed the boundary and where it came from, and an empty centre nobody claims. Includes hypotheses, the Case Zero experiment, a three-stage test programme for a hyper model, and falsification criteria.
    File: `Standing-Recognition-and-the-Empty-Centre.md`
+
+2. **The Shadow of Time and the Projector** — *Bodies Create Awareness, and Now Is the Frame Being Projected* (30 December 2026)
+   Each snapshot is the shadow of time; a body is the Filter standing as a projector, creating awareness by playing a life from beginning to end, and now is the frame currently being projected. Examined beside relativity's refusal of a universal present and the interpretive block picture of time, with the wagon-wheel counting kept as a toy.
+   File: `The-Shadow-of-Time-and-the-Projector.md`
 
 ## Proposed next
 
