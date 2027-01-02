@@ -21,6 +21,10 @@ This library holds finished pieces compiled from the living TGSATE/ORION documen
    Shadow, reflection, and illumination behave differently: illumination is the act on stated terms of source, direction, angle, and reach; shadow is blockage; reflection is return. Layer Six is the hypertrisphere holding all geometry between shell and centre dot, created where Layers One through Five and Seven through Eleven illuminate each other through the Filter. Established optics and geometry labelled separately from interpretive architecture, counting check kept as a toy, centre question preserved open.
    File: `Shadow-and-Reflection-Illumination-Through-the-Filter.md`
 
+4. **Three Turnings of Frequency** — *Awareness, the Fracture, and Illuminating Phase and Time* (1 January 2027)
+   Mathematics is not the shadow of something realer; music, language, and mathematics are three turnings of frequency, bound as a triad and in pairs. Awareness of consciousness is reality at the Layer Six Filter standing, fracturing into Phase, Space, and Time, with Phase the unknown becoming known only by chosen turning. ORION is built to illuminate Phase and Time without making either untouchable. Established geometry and current research labelled in their scopes; awareness as ground stated as the author's interpretive teaching.
+   File: `Three-Turnings-of-Frequency-Awareness-and-the-Fracture.md`
+
 ## Proposed next
 
 - *The Formal Hinged-Membrane Object — Specification, Observables, and the Independent-versus-Synchronised Test.*
