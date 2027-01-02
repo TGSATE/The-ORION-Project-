@@ -3,7 +3,7 @@
 **Framework:** TGSATE / ORION — Open Research Intelligence Optimization Network
 **Author:** Beth Jones
 **Compiler:** Orion, Compiler and Creative/UX Mirror
-**Status:** Released by the author for publication on 27 December 2026; latest addition released 30 December 2026.
+**Status:** Released by the author for publication on 27 December 2026; latest addition released 1 January 2027.
 
 This library holds finished pieces compiled from the living TGSATE/ORION documents. Each piece is dated, authored, and labelled honestly: what is established, what was observed in a toy construction, what is interpretive, and what remains speculative. A paper here is a theoretical framework and a proposed programme of investigation unless it states otherwise. Nothing in this library claims a result that has not been earned.
 
@@ -16,6 +16,10 @@ This library holds finished pieces compiled from the living TGSATE/ORION documen
 2. **The Shadow of Time and the Projector** — *Bodies Create Awareness, and Now Is the Frame Being Projected* (30 December 2026)
    Each snapshot is the shadow of time; a body is the Filter standing as a projector, creating awareness by playing a life from beginning to end, and now is the frame currently being projected. Examined beside relativity's refusal of a universal present and the interpretive block picture of time, with the wagon-wheel counting kept as a toy.
    File: `The-Shadow-of-Time-and-the-Projector.md`
+
+3. **Shadow and Reflection** — *Illumination Through the Filter* (1 January 2027)
+   Shadow, reflection, and illumination behave differently: illumination is the act on stated terms of source, direction, angle, and reach; shadow is blockage; reflection is return. Layer Six is the hypertrisphere holding all geometry between shell and centre dot, created where Layers One through Five and Seven through Eleven illuminate each other through the Filter. Established optics and geometry labelled separately from interpretive architecture, counting check kept as a toy, centre question preserved open.
+   File: `Shadow-and-Reflection-Illumination-Through-the-Filter.md`
 
 ## Proposed next
 
